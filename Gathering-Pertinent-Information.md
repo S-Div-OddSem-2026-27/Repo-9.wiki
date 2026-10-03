@@ -43,7 +43,7 @@ td
 	text-decoration:underline;
 	text-underline-style:single;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
