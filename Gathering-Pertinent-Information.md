@@ -1,4 +1,4 @@
-Table 1 by Aman Koya
+**Table 1 by Aman Koya**
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -76,7 +76,7 @@ esp32,breadboard,touch sensor, connecting   wires | the touch sensor detects the
 
 
 
-Table 2 by Apoorva Kulkarni
+
 
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -269,3 +269,4 @@ SL.No	Electrical Components	Mechanical Components	Links
 8	Colour display (eyes), camera, touch sensors, speaker, microphone, battery, charging port, wireless charging pad with USB cable	White plastic head, body with side arm panels, top slot, round charging base	[https://www.instagram.com/reel/DbIUL1yJipm/?stkn=MTdraG42YW R4ZGZ2Mg==](https://www.instagram.com/reel/DbIUL1yJipm/?stkn=MTdraG42YWR4ZGZ2Mg==)
 9	LCD display (teal eyes), camera, microphones, speaker, touch sensors, LED lights on headphones, servo motors, PCB, battery	Plastic head shell, headphone band and ear cups, legs, foot base, screws, knitted hat (accessory)	[https://www.instagram.com/reel/DdLrimWpNcX/?stkn=MXR5bnpuY XVidDkzdQ==](https://www.instagram.com/reel/DdLrimWpNcX/?stkn=MXR5bnpuYXVidDkzdQ==)
 10	LCD display (teal eyes), camera, microphones, speaker, touch sensors, LED lights on headphones, servo motors, PCB, battery	Plastic head shell, headphone band and ear cups, legs, foot base, screws, knitted hat (accessory)	[https://youtube.com/shorts/28xM8M-obHM?si=CZ7T9poxauBoG0N V](https://youtube.com/shorts/28xM8M-obHM?si=CZ7T9poxauBoG0NV)
+**Table 2 by Apoorva Kulkarni**
