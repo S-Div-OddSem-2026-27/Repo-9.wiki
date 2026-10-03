@@ -73,7 +73,12 @@ esp32,breadboard,touch sensor, connecting   wires | the touch sensor detects the
 
 
 
+
+
+
 Table 2 by Apoorva Kulkarni
+
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
