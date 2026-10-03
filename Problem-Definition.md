@@ -4,7 +4,7 @@ The main objective of the Emotional Bot is to recognize basic human emotions and
 
 **1.2 CONSTRAINTS**
 
-In building the Emotional Bot, the total cost should not exceed **₹3,000** and its maximum size should be **30 × 30 × 30 cm**. The bot should operate using a **5V power** supply and should **weigh less than 2 kg**. It should be able to operate continuously for a** minimum of 1 hour**. The response time of the bot should be within approximately **5 seconds**. The bot should recognize only a limited number of basic emotions and the emotion detection may not always be completely accurate. It should be made using safe, lightweight and non-sharp materials and should be suitable for normal indoor use.
+In building the Emotional Bot, the total cost should not exceed **₹3,000** and its maximum size should be **30 × 30 × 30 cm**. The bot should operate using a **5V power** supply and should **weigh less than 2 kg**. It should be able to operate continuously for a **minimum of 1 hour**. The response time of the bot should be within approximately **5 seconds**. The bot should recognize only a limited number of basic emotions and the emotion detection may not always be completely accurate. It should be made using safe, lightweight and non-sharp materials and should be suitable for normal indoor use.
 
 **1.3 FUNCTIONS**
 
